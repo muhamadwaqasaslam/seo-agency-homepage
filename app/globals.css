@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+:root {
+  --background: #eef3ff;
+  --foreground: #172554;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+}
+
+.theme-light {
+  --page-bg: #eef3ff;
+  --section-bg: #f8fbff;
+  --surface: rgba(255, 255, 255, 0.82);
+  --surface-strong: rgba(255, 255, 255, 0.96);
+  --surface-muted: rgba(226, 232, 255, 0.72);
+  --sidebar-bg: linear-gradient(180deg, #ffffff 0%, #eef3ff 100%);
+  --sidebar-card: #ffffff;
+  --border: rgba(37, 99, 235, 0.13);
+  --text: #151943;
+  --muted: #526078;
+  --soft: #eef3ff;
+  --nav: rgba(255, 255, 255, 0.78);
+  --hero: radial-gradient(circle at 18% 22%, rgba(124, 58, 237, 0.2), transparent 32%),
+    radial-gradient(circle at 82% 16%, rgba(14, 165, 233, 0.22), transparent 30%),
+    linear-gradient(135deg, #f7faff 0%, #eef3ff 46%, #ffffff 100%);
+}
+
+.theme-dark {
+  --page-bg: #050711;
+  --section-bg: #090d1d;
+  --surface: rgba(255, 255, 255, 0.06);
+  --surface-strong: rgba(9, 13, 29, 0.84);
+  --surface-muted: rgba(15, 23, 42, 0.62);
+  --sidebar-bg: linear-gradient(180deg, #090d1d 0%, #050711 100%);
+  --sidebar-card: #0f172a;
+  --border: rgba(255, 255, 255, 0.12);
+  --text: #ffffff;
+  --muted: #cbd5e1;
+  --soft: #0f172a;
+  --nav: rgba(5, 7, 17, 0.76);
+  --hero: radial-gradient(circle at 18% 22%, rgba(124, 58, 237, 0.35), transparent 32%),
+    radial-gradient(circle at 82% 16%, rgba(14, 165, 233, 0.32), transparent 30%),
+    linear-gradient(135deg, #050711 0%, #090d22 46%, #050711 100%);
+}
+
+::selection {
+  background: rgba(34, 211, 238, 0.35);
+  color: #ffffff;
+}
